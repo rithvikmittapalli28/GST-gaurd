@@ -1,0 +1,5 @@
+-keep class com.billguard.app.data.local.entity.** { *; }
+-keep class com.billguard.app.domain.model.** { *; }
+-keep class com.billguard.app.data.remote.dto.** { *; }
+-keepattributes *Annotation*
+-dontwarn net.sqlcipher.**

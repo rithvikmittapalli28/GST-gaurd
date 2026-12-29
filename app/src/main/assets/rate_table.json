@@ -1,0 +1,1649 @@
+[
+  {
+    "hsn_code": "0401",
+    "description": "Ultra-High Temperature (UHT) milk, fresh milk and cream",
+    "category": "Groceries",
+    "rate": 0.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "0406",
+    "description": "Chena or paneer, pre-packaged and labelled",
+    "category": "Groceries",
+    "rate": 0.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1905",
+    "description": "Pizza bread, khakhra, chapathi, roti, paratha, parotta and Indian breads",
+    "category": "Groceries",
+    "rate": 0.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2106",
+    "description": "Khakhra, chapathi, roti, paratha, parotta and other Indian breads",
+    "category": "Groceries",
+    "rate": 0.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "0402",
+    "description": "Condensed milk, milk powder",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "0405",
+    "description": "Butter, ghee, butter oil and dairy spreads derived from milk",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "0406",
+    "description": "Cheese, cheddar, mozzarella, processed cheese",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "0801",
+    "description": "Brazil nuts, coconuts, cashew nuts dried or shelled",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "0802",
+    "description": "Dried nuts, almonds, hazelnuts, chestnuts, pistachios, walnuts, pine nuts",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "0804",
+    "description": "Dates (soft or hard), figs, pineapples, avocados, guavas, dried mangoes",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "0805",
+    "description": "Citrus fruit, oranges, mandarins, lemons, limes dried",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "0813",
+    "description": "Dried fruits, raisins, apricot, prunes, mixtures of nuts or dried fruits",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1107",
+    "description": "Malt, whether or not roasted",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1108",
+    "description": "Starches, corn starch, potato starch, inulin",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1212",
+    "description": "Edible seeds, pumpkin seeds, chia, flax, sunflower, melon seeds",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1302",
+    "description": "Vegetable saps, extracts, agar-agar and thickeners",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1501",
+    "description": "Edible animal fats and oils, lard, poultry fat",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1517",
+    "description": "Margarine, edible mixtures of animal or vegetable fats and oils",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1601",
+    "description": "Sausages and similar meat food preparations",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1602",
+    "description": "Prepared or preserved meat, chicken, mutton",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1604",
+    "description": "Prepared or preserved fish, tuna, sardines, caviar",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1605",
+    "description": "Prepared or preserved crustaceans, prawns, shrimp, crab",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1701",
+    "description": "Refined sugar with flavouring/colouring, sugar cubes",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1702",
+    "description": "Glucose, fructose, lactose, maltose, sugar syrup, artificial honey, caramel",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1704",
+    "description": "Sugar boiled confectionery, candy, toffee, sweets, chewing gum",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1804",
+    "description": "Cocoa butter, fat and oil",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1805",
+    "description": "Cocoa powder, not containing added sugar",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1806",
+    "description": "Chocolates, chocolate bars, cocoa food preparations",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1901",
+    "description": "Malt extract, food preparations of flour, starch, amla, dried fruit preps",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1902",
+    "description": "Pasta, spaghetti, macaroni, noodles, vermicelli, couscous",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1904",
+    "description": "Corn flakes, bulgar wheat, cereal flakes, roasted makhana, makana, puffed rice",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1905",
+    "description": "Pastry, cakes, biscuits, cookies, rusks, wafers, extruded savoury salted snacks",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2001",
+    "description": "Pickles, vegetables, fruit and nuts preserved in vinegar or acetic acid",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2002",
+    "description": "Tomato puree, prepared or preserved tomatoes",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2004",
+    "description": "Frozen prepared vegetables, french fries",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2005",
+    "description": "Canned vegetables, sweet corn, peas, olives, potato chips",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2006",
+    "description": "Candied fruit, murabba, fruit peel preserved by sugar",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2007",
+    "description": "Jams, fruit jellies, marmalades, fruit or nut puree and peanut butter",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2008",
+    "description": "Roasted salted groundnuts, cashews, roasted nuts and seeds, fruit squash",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2009",
+    "description": "Fruit juices, vegetable juices, tender coconut water pre-packaged",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2101",
+    "description": "Coffee extracts, instant coffee, tea extracts, roasted chicory",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2102",
+    "description": "Yeasts and prepared baking powders",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2103",
+    "description": "Sauces, ketchup, tomato sauce, mustard, curry paste, mayonnaise, salad dressing, soya sauce",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2104",
+    "description": "Soups and broths, homogenised composite food preparations",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2105",
+    "description": "Ice cream, kulfi, frozen dessert and edible ice",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2106",
+    "description": "Namkeens, bhujia, mixture, chabena, soya bari, batters, diabetic foods, food preparations, amla masala",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "21069020",
+    "description": "Pan masala",
+    "category": "Groceries",
+    "rate": 40.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2201",
+    "description": "Drinking water 20L, mineral water and aerated water without added sugar or flavour",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "220299",
+    "description": "Soya milk drinks, fruit pulp drinks, milk beverages, plant-based milk drinks",
+    "category": "Groceries",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2202",
+    "description": "Aerated water, soft drinks, soda, cola, sweetened/flavoured beverages, caffeinated energy drinks, carbonated fruit beverages",
+    "category": "Groceries",
+    "rate": 40.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "220210",
+    "description": "Aerated waters and cold drinks with added sugar or flavour",
+    "category": "Groceries",
+    "rate": 40.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "22029990",
+    "description": "Caffeinated beverages and energy drinks",
+    "category": "Groceries",
+    "rate": 40.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "1404",
+    "description": "Bidi wrapper leaves (tendu), Indian katha",
+    "category": "Other",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2403",
+    "description": "Bidi",
+    "category": "Other",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2401",
+    "description": "Unmanufactured tobacco and tobacco refuse",
+    "category": "Other",
+    "rate": 40.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2402",
+    "description": "Cigars, cheroots, cigarillos and cigarettes of tobacco",
+    "category": "Other",
+    "rate": 40.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2404",
+    "description": "Products containing tobacco or nicotine intended for inhalation without combustion",
+    "category": "Other",
+    "rate": 40.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8424",
+    "description": "Sprinklers, drip irrigation system, nozzles, mechanical sprayers",
+    "category": "Other",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8432",
+    "description": "Agricultural, horticultural or forestry soil preparation machinery",
+    "category": "Other",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8433",
+    "description": "Harvesting or threshing machinery, grass or hay mowers",
+    "category": "Other",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8436",
+    "description": "Poultry incubators, brooders, bee-keeping and agricultural machinery",
+    "category": "Other",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8479",
+    "description": "Composting machines",
+    "category": "Other",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8701",
+    "description": "Tractors (except road tractors >1800cc)",
+    "category": "Travel",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "3808",
+    "description": "Bio-pesticides and neem based pesticides",
+    "category": "Other",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2701",
+    "description": "Coal, briquettes and solid fuels manufactured from coal",
+    "category": "Fuel",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2702",
+    "description": "Lignite",
+    "category": "Fuel",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2703",
+    "description": "Peat",
+    "category": "Fuel",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2710",
+    "description": "Petroleum oils, lubricants, engine oil",
+    "category": "Fuel",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8419",
+    "description": "Solar water heater and system",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "54",
+    "description": "Manmade filament sewing thread and synthetic filament yarns",
+    "category": "Clothing & Footwear",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "55",
+    "description": "Synthetic or artificial staple fibres and sewing thread",
+    "category": "Clothing & Footwear",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "57",
+    "description": "Carpets, rugs, bath mats and textile floor coverings",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "58",
+    "description": "Terry towelling, towels, gauze, lace, embroidery, quilted textile products",
+    "category": "Clothing & Footwear",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "6501",
+    "description": "Textile caps",
+    "category": "Clothing & Footwear",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "6505",
+    "description": "Hats (knitted/crocheted) or made up from textile fabrics",
+    "category": "Clothing & Footwear",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "61",
+    "description": "Knitted apparel, t-shirts, sweaters, vests, socks, hoodies of sale value not exceeding Rs 2500 per piece",
+    "category": "Clothing & Footwear",
+    "rate": 5.0,
+    "price_threshold": 2500.0,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "61",
+    "description": "Knitted apparel and clothing accessories of sale value exceeding Rs 2500 per piece",
+    "category": "Clothing & Footwear",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "62",
+    "description": "Woven apparel, shirts, trousers, jeans, kurtas, sarees, dresses not exceeding Rs 2500 per piece",
+    "category": "Clothing & Footwear",
+    "rate": 5.0,
+    "price_threshold": 2500.0,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "62",
+    "description": "Woven apparel and clothing accessories exceeding Rs 2500 per piece",
+    "category": "Clothing & Footwear",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "63",
+    "description": "Bed sheets, curtains, blankets, made up textile articles not exceeding Rs 2500 per piece",
+    "category": "Clothing & Footwear",
+    "rate": 5.0,
+    "price_threshold": 2500.0,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "63",
+    "description": "Made up textile articles exceeding Rs 2500 per piece",
+    "category": "Clothing & Footwear",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9404",
+    "description": "Cotton quilts and quilted textile products not exceeding Rs 2500 per piece, coir products",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": 2500.0,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9404",
+    "description": "Cotton quilts and quilted textile products exceeding Rs 2500 per piece",
+    "category": "Home & Furniture",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "64",
+    "description": "Footwear, shoes, sandals, sneakers, slippers of sale value not exceeding Rs 2500 per pair",
+    "category": "Clothing & Footwear",
+    "rate": 5.0,
+    "price_threshold": 2500.0,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "64",
+    "description": "Footwear, shoes, boots, sneakers of sale value exceeding Rs 2500 per pair",
+    "category": "Clothing & Footwear",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "30",
+    "description": "All drugs and medicines, tablets, capsules, syrups, ointments, Ayurvedic and homeopathic medicaments",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "3004",
+    "description": "Retail medicaments, paracetamol, antibiotics, tablets, capsules, syrups, insulin",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "3005",
+    "description": "Wadding, gauze, bandages, dressings, adhesive plasters, cotton",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "3822",
+    "description": "Diagnostic kits and reagents",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "4015",
+    "description": "Surgical rubber gloves and medical examination gloves",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9001",
+    "description": "Contact lenses, spectacle lenses",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9003",
+    "description": "Frames and mountings for spectacles",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9004",
+    "description": "Spectacles and goggles for correcting vision",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9018",
+    "description": "Medical, surgical, dental instruments, glucometer, BP monitor",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9025",
+    "description": "Thermometers for medical, surgical or dental usage",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "4016",
+    "description": "Erasers",
+    "category": "Education",
+    "rate": 0.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "4901",
+    "description": "Printed books, textbooks, study guides",
+    "category": "Education",
+    "rate": 0.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "4905",
+    "description": "Maps, atlases, wall maps and globes",
+    "category": "Education",
+    "rate": 0.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8214",
+    "description": "Pencil sharpeners",
+    "category": "Education",
+    "rate": 0.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9608",
+    "description": "Pens, ballpoint pens, pencils, propelling pencils",
+    "category": "Education",
+    "rate": 0.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9609",
+    "description": "Pencils, crayons, pastels, drawing charcoals and chalk",
+    "category": "Education",
+    "rate": 0.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "4820",
+    "description": "Exercise book, graph book, laboratory notebook and notebooks",
+    "category": "Education",
+    "rate": 0.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "4802",
+    "description": "Uncoated paper and paperboard used for exercise book, graph book and notebooks",
+    "category": "Education",
+    "rate": 0.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "7310",
+    "description": "Mathematical boxes, geometry boxes, colour boxes and milk cans",
+    "category": "Education",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "7326",
+    "description": "Geometry boxes, colour boxes and art ware of iron",
+    "category": "Education",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "3304",
+    "description": "Talcum powder, face powder",
+    "category": "Personal Care",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "3305",
+    "description": "Hair oil, shampoo",
+    "category": "Personal Care",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "3306",
+    "description": "Toothpaste, tooth powder, dental floss",
+    "category": "Personal Care",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "3307",
+    "description": "Shaving cream, shaving lotion, aftershave lotion",
+    "category": "Personal Care",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "3401",
+    "description": "Toilet soap, bathing soap bars and cakes",
+    "category": "Personal Care",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9603",
+    "description": "Tooth brushes including dental-plate brushes",
+    "category": "Personal Care",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9615",
+    "description": "Combs, hair-slides, hairpins and hair clips",
+    "category": "Personal Care",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9619",
+    "description": "Baby diapers, napkins, napkin liners, sanitary pads",
+    "category": "Personal Care",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "3406",
+    "description": "Candles, tapers and handcrafted candles",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "3605",
+    "description": "Safety matches, matchbox",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "4419",
+    "description": "Tableware and kitchenware of wood",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "6601",
+    "description": "Umbrellas and sun umbrellas",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "6911",
+    "description": "Porcelain or china tableware and kitchenware, plates, mugs",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "6912",
+    "description": "Ceramic, clay and terracotta tableware and kitchenware",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "7323",
+    "description": "Iron and steel kitchen utensils, cookware, vessels",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "7418",
+    "description": "Copper kitchen utensils and household articles",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "7615",
+    "description": "Aluminium kitchen utensils and household articles",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8452",
+    "description": "Sewing machines and needles",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9403",
+    "description": "Furniture made of bamboo, cane or rattan",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9405",
+    "description": "Lamps, lanterns and handcrafted lamps",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8712",
+    "description": "Bicycles and cycles, not motorised",
+    "category": "Travel",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8415",
+    "description": "Air-conditioning machines, split AC, window AC",
+    "category": "Electronics",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8422",
+    "description": "Dish washing machines, household dishwashers",
+    "category": "Electronics",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8528",
+    "description": "Television sets, LCD LED TV, computer monitors, projectors, set top box",
+    "category": "Electronics",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8517",
+    "description": "Smartphones, mobile phones, chargers, routers",
+    "category": "Electronics",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2020-04-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8471",
+    "description": "Laptops, computers, tablets, printers, keyboards, mouse",
+    "category": "Electronics",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8507",
+    "description": "Electric accumulators, inverter batteries (other than Li-ion)",
+    "category": "Electronics",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "4817",
+    "description": "Paper stationery pouches, wallets, writing compendiums, envelopes",
+    "category": "Education",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "4819",
+    "description": "Corrugated and non-corrugated paper cartons, boxes and cases",
+    "category": "Other",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "4802",
+    "description": "Uncoated writing, printing and graphic paper (other than notebooks)",
+    "category": "Education",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "4804",
+    "description": "Uncoated kraft paper and paperboard",
+    "category": "Other",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "4810",
+    "description": "Coated paper and paperboard",
+    "category": "Other",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "4011",
+    "description": "New pneumatic rubber tyres for cars and bikes",
+    "category": "Travel",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8703",
+    "description": "Motor cars small (petrol <=1200cc / diesel <=1500cc, length <=4000mm) and ambulances",
+    "category": "Travel",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8708",
+    "description": "Automobile parts and accessories",
+    "category": "Travel",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8711",
+    "description": "Motorcycles and scooters up to 350cc",
+    "category": "Travel",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9503",
+    "description": "Non-electronic toys, tricycles, scooters, pedal cars, wooden dolls",
+    "category": "Other",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9504",
+    "description": "Playing cards, chess board, carom board, ludo, board games",
+    "category": "Other",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9506",
+    "description": "Sports goods, cricket bat, football, badminton racket",
+    "category": "Other",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "4202",
+    "description": "Handbags, cotton/jute shopping bags, pouches, purses, jewellery box",
+    "category": "Clothing & Footwear",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "4203",
+    "description": "Sports gloves",
+    "category": "Clothing & Footwear",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "2523",
+    "description": "Portland cement and hydraulic cements",
+    "category": "Home & Furniture",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "6802",
+    "description": "Carved stone statues, idols and ornamental stone work",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9963",
+    "description": "Restaurant food service, cafe, dining, hotel accommodation <= Rs 7500 per day",
+    "category": "Dining",
+    "rate": 5.0,
+    "price_threshold": 7500.0,
+    "effective_from": "2017-11-15",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9964",
+    "description": "Air transport non-economy class and motor vehicle passenger transport",
+    "category": "Travel",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9968",
+    "description": "Local delivery and courier services",
+    "category": "Travel",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9971",
+    "description": "Individual health insurance and life insurance (Exempt)",
+    "category": "Medical",
+    "rate": 0.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9997",
+    "description": "Beauty salon and physical well-being services",
+    "category": "Personal Care",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9996",
+    "description": "Cinema movie ticket up to Rs 100",
+    "category": "Other",
+    "rate": 5.0,
+    "price_threshold": 100.0,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9954",
+    "description": "Works contract and construction services",
+    "category": "Home & Furniture",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9965",
+    "description": "Goods transport agency (GTA) and rail/pipeline transport",
+    "category": "Travel",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9966",
+    "description": "Renting of motor vehicles and transport with fuel",
+    "category": "Travel",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "7321",
+    "description": "Solar cookers, kerosene burners and stoves of iron or steel",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8516",
+    "description": "Solar cookers",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "56",
+    "description": "Wadding, absorbent cotton, felt, nonwovens, ropes and yarn",
+    "category": "Clothing & Footwear",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "59",
+    "description": "Coated textile fabrics, linoleum, canvas, conveyor belts",
+    "category": "Clothing & Footwear",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "28",
+    "description": "Anaesthetics, medical grade oxygen, iodine, hydrogen peroxide, potassium iodate",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "3001",
+    "description": "Heparin, organo-therapeutic glands and extracts",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "3002",
+    "description": "Antisera, vaccines, immunological products and blood fractions",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "3003",
+    "description": "Medicaments, Ayurvedic, Unani, Siddha, homeopathic medicines",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "3006",
+    "description": "Sterile surgical sutures, catgut, dental dressings",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9019",
+    "description": "Mechano-therapy, massage, oxygen and aerosol therapy apparatus",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9020",
+    "description": "Breathing appliances and gas masks",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9022",
+    "description": "X-ray apparatus and radiography medical equipment",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9027",
+    "description": "Laboratory and physical/chemical medical analysis instruments",
+    "category": "Medical",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9804",
+    "description": "Dutiable articles intended for personal use (imports)",
+    "category": "Other",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "41",
+    "description": "Prepared leather and composition leather",
+    "category": "Clothing & Footwear",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "44",
+    "description": "Wood articles, hangers, frames, packing boxes, particle boards",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "45",
+    "description": "Natural cork, corks, stoppers and shuttlecock cork bottom",
+    "category": "Other",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "68",
+    "description": "Sand lime bricks, carved stone art ware and stone inlay work",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8306",
+    "description": "Base metal bells, gongs, idols, photo frames, mirrors, Bidriware",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8407",
+    "description": "Spark-ignition internal combustion piston engines",
+    "category": "Other",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8408",
+    "description": "Diesel compression-ignition internal combustion piston engines",
+    "category": "Other",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8413",
+    "description": "Fuel, lubricating and cooling pumps",
+    "category": "Other",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8702",
+    "description": "Motor vehicles for transport of ten or more persons, buses",
+    "category": "Travel",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8704",
+    "description": "Motor vehicles for transport of goods",
+    "category": "Travel",
+    "rate": 18.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "8806",
+    "description": "Unmanned aircrafts and drones",
+    "category": "Electronics",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "hsn_code": "9701",
+    "description": "Hand paintings, drawings and pastels",
+    "category": "Home & Furniture",
+    "rate": 5.0,
+    "price_threshold": null,
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  }
+]

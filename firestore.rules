@@ -1,0 +1,26 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Aggregates can only be read by anyone, written ONLY by trusted backend Cloud Functions
+    match /shop_trust_aggregates/{gstin} {
+      allow read: if true;
+      allow write: if false; // Strict: clients can NEVER write aggregates directly
+    }
+
+    // Individual contributions: clients can create new anonymized submissions, cannot read others' or update/delete
+    match /contributions/{invoiceHash} {
+      allow create: if request.auth != null
+                    && request.resource.data.invoice_hash == invoiceHash
+                    && request.resource.data.gstin is string
+                    && request.resource.data.user_id == request.auth.uid;
+      allow read, update, delete: if false;
+    }
+
+    // Disputes: anyone authenticated can submit a dispute report
+    match /disputes/{disputeId} {
+      allow create: if request.auth != null;
+      allow read, update, delete: if false;
+    }
+  }
+}

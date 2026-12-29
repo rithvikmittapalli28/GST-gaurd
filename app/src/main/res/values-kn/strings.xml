@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಬಿಲ್ ಗಾರ್ಡ್</string>
+    <string name="disclaimer_banner">ಫಲಿತಾಂಶಗಳು ಕೇವಲ ಮಾಹಿತಿಗಾಗಿ ಮತ್ತು ಕಾನೂನು ಅಥವಾ ತೆರಿಗೆ ಸಲಹೆಯಲ್ಲ.</string>
+    <string name="status_no_issues">ಯಾವುದೇ ಸಮಸ್ಯೆ ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string name="status_possible_mismatch">ಸಂಭಾವ್ಯ ದರ ಹೊಂದಾಣಿಕೆಯಾಗುತ್ತಿಲ್ಲ</string>
+    <string name="status_needs_review">ಪರಿಶೀಲನೆ ಅಗತ್ಯವಿದೆ</string>
+    <string name="status_unverified_gstin">GSTIN ಪರಿಶೀಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="composition_scheme_warning">ಮಾರಾಟಗಾರರು ಕಾಂಪೋಸಿಷನ್ ಯೋಜನೆಯಡಿಯಲ್ಲಿ ನೋಂದಾಯಿಸಿಕೊಂಡಿದ್ದಾರೆ ಮತ್ತು ಪ್ರತ್ಯೇಕವಾಗಿ GST ವಿಧಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
+    
+    <string name="onboarding_title">ಭಾರತೀಯ ಗ್ರಾಹಕರಿಗೆ ಸ್ಮಾರ್ಟ್ GST ಪರಿಶೀಲನೆ</string>
+    <string name="onboarding_subtitle">ನಿಮ್ಮ ಬಿಲ್‌ಗಳನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ, GSTIN ಪರಿಶೀಲಿಸಿ ಮತ್ತು ನಿಖರವಾದ GST ದರಗಳನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</string>
+    <string name="onboarding_consent_label">ಅಂಗಡಿಯ ನಂಬಿಕೆ ಸ್ಕೋರ್‌ಗಳಿಗಾಗಿ ಅನಾಮಧೇಯ ಪರಿಶೀಲನಾ ಡೇಟಾವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ (DPDP ಕಾಯಿದೆ ಅನುಸರಣೆ). ನೀವು ಇದನ್ನು ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಬದಲಾಯಿಸಬಹುದು.</string>
+    <string name="onboarding_consent_accept">ಒಪ್ಪಿಕೊಳ್ಳಿ ಮತ್ತು ಮುಂದುವರಿಯಿರಿ</string>
+    <string name="onboarding_consent_decline">ಹಂಚಿಕೊಳ್ಳದೆ ಮುಂದುವರಿಯಿರಿ</string>
+    
+    <string name="home_title">ಬಿಲ್ ಗಾರ್ಡ್</string>
+    <string name="home_recent_bills">ಇತ್ತೀಚಿನ ಸ್ಕ್ಯಾನ್‌ಗಳು</string>
+    <string name="home_monthly_spend">ಮಾಸಿಕ ವೆಚ್ಚ ಮತ್ತು GST</string>
+    <string name="home_no_bills">ಇನ್ನೂ ಯಾವುದೇ ಬಿಲ್‌ಗಳನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಲಾಗಿಲ್ಲ.</string>
+    <string name="scan_fab_content_desc">ಹೊಸ ಬಿಲ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ</string>
+    
+    <string name="scan_title">ಬಿಲ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ</string>
+    <string name="scan_processing">ಬಿಲ್ ಸಂಸ್ಕರಿಸಲಾಗುತ್ತಿದೆ...</string>
+    <string name="scan_extracting_ocr">ಆನ್-ಡಿವೈಸ್ OCR ಚಾಲನೆಯಲ್ಲಿದೆ...</string>
+    <string name="scan_llm_fallback">AI ಜೊತೆಗೆ ಡೇಟಾ ಸಂಸ್ಕರಣೆ...</string>
+    
+    <string name="review_title">ಹೊರತೆಗೆಯಲಾದ ಡೇಟಾವನ್ನು ಪರಿಶೀಲಿಸಿ</string>
+    <string name="review_subtitle">ಪರಿಶೀಲನೆ ನಡೆಸುವ ಮುನ್ನ ವಿವರಗಳನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</string>
+    <string name="label_store_name">ಅಂಗಡಿಯ ಹೆಸರು</string>
+    <string name="label_gstin">GSTIN</string>
+    <string name="label_invoice_number">ಇನ್‌ವಾಯ್ಸ್ ಸಂಖ್ಯೆ</string>
+    <string name="label_invoice_date">ಇನ್‌ವಾಯ್ಸ್ ದಿನಾಂಕ (YYYY-MM-DD)</string>
+    <string name="label_total_tax">ಒಟ್ಟು ತೆರಿಗೆ (₹)</string>
+    <string name="label_grand_total">ಒಟ್ಟು ಮೊತ್ತ (₹)</string>
+    <string name="label_line_items">ವಸ್ತುಗಳು</string>
+    <string name="btn_add_item">ವಸ್ತು ಸೇರಿಸಿ</string>
+    <string name="btn_verify_bill">GST ಪರಿಶೀಲನೆ ಚಾಲನೆ ಮಾಡಿ</string>
+    
+    <string name="verification_title">ಪರಿಶೀಲನಾ ಫಲಿತಾಂಶ</string>
+    <string name="section_gstin_details">GSTIN ವಿವರಗಳು</string>
+    <string name="section_tax_analysis">ತೆರಿಗೆ ವಿಶ್ಲೇಷಣೆ</string>
+    <string name="section_items">ವಸ್ತು ವಿವರಣೆ</string>
+    <string name="charged_vs_expected">ವಿಧಿಸಲಾಗಿದೆ: %1$.1f%% | ನಿರೀಕ್ಷಿತ: %2$.1f%%</string>
+    <string name="possible_overcharge">ಸಂಭಾವ್ಯ ಹೆಚ್ಚುವರಿ ಶುಲ್ಕ: ₹%1$.2f</string>
+    <string name="total_possible_overcharge">ಒಟ್ಟು ಸಂಭಾವ್ಯ ಹೆಚ್ಚುವರಿ ಶುಲ್ಕ: ₹%1$.2f</string>
+    <string name="btn_view_shop_trust">ಅಂಗಡಿ ನಂಬಿಕೆ ವಿವರಗಳನ್ನು ವೀಕ್ಷಿಸಿ</string>
+    <string name="btn_save_bill">ಬಿಲ್ ಉಳಿಸಿ</string>
+    
+    <string name="insights_title">ವೆಚ್ಚಗಳು ಮತ್ತು ಒಳನೋಟಗಳು</string>
+    <string name="insights_total_spend">ಒಟ್ಟು ಖರ್ಚು: ₹%1$.2f</string>
+    <string name="insights_total_gst">ಪಾವತಿಸಿದ ಒಟ್ಟು GST: ₹%1$.2f</string>
+    <string name="filter_all">ಎಲ್ಲಾ ವರ್ಗಗಳು</string>
+    
+    <string name="shop_detail_title">ಅಂಗಡಿ ನಂಬಿಕೆ ಮಾಹಿತಿ</string>
+    <string name="shop_not_enough_data">ಇನ್ನೂ ಸಾಕಷ್ಟು ಡೇಟಾ ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="shop_factual_summary">ಈ ಅಂಗಡಿಗಾಗಿ ಪರಿಶೀಲಿಸಲಾದ %2$d ಬಿಲ್‌ಗಳಲ್ಲಿ %1$d ಬಿಲ್‌ಗಳು ಸಂಭಾವ್ಯ ದರ ಹೊಂದಾಣಿಕೆಯಾಗುತ್ತಿಲ್ಲ ಎಂದು ತೋರಿಸಿದೆ (ಕಳೆದ 12 ತಿಂಗಳು).</string>
+    <string name="shop_disclaimer">ಬಳಕೆದಾರರು ಸ್ಕ್ಯಾನ್ ಮಾಡಿದ ಬಿಲ್‌ಗಳನ್ನು ಆಧರಿಸಿದೆ; ವರ್ಗೀಕರಣ ದೋಷಗಳನ್ನು ಹೊಂದಿರಬಹುದು.</string>
+    <string name="btn_report_dispute">ದೋಷವನ್ನು ವರದಿ ಮಾಡಿ / ಅಂಗಡಿ ಮಾಲೀಕರ ವಿವಾದ</string>
+    <string name="dispute_dialog_title">ವಿವಾದವನ್ನು ಸಲ್ಲಿಸಿ</string>
+    <string name="dispute_reason_hint">ನಂಬಿಕೆ ಅಂಕಿಅಂಶಗಳಲ್ಲಿನ ಸಮಸ್ಯೆಯನ್ನು ವಿವರಿಸಿ...</string>
+    <string name="btn_submit">ಸಲ್ಲಿಸಿ</string>
+    <string name="btn_cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="dispute_under_review_note">ಈ ಅಂಗಡಿಯ ಕೆಲವು ಎಣಿಕೆಗಳು ಪ್ರಸ್ತುತ ಪರಿಶೀಲನೆಯಲ್ಲಿವೆ.</string>
+    
+    <string name="settings_title">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="settings_language">ಭಾಷೆ</string>
+    <string name="settings_contribution">ಅನಾಮಧೇಯ ಡೇಟಾವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="settings_contribution_desc">ಅನಾಮಧೇಯ ಪರಿಶೀಲನಾ ಸಂಶೋಧನೆಗಳನ್ನು ಕೊಡುಗೆ ನೀಡುವ ಮೂಲಕ ಇತರ ಗ್ರಾಹಕರಿಗೆ ಸಹಾಯ ಮಾಡಿ.</string>
+    <string name="settings_export_csv">ಡೇಟಾ ರಫ್ತು ಮಾಡಿ (CSV)</string>
+    <string name="settings_delete_all">ನನ್ನ ಎಲ್ಲಾ ಡೇಟಾವನ್ನು ಅಳಿಸಿ</string>
+    <string name="delete_confirm_title">ಎಲ್ಲಾ ಸಂಗ್ರಹಿಸಿದ ಡೇಟಾವನ್ನು ಅಳಿಸಬೇಕೆ?</string>
+    <string name="delete_confirm_desc">ಇದು ನಿಮ್ಮ ಸಾಧನದಿಂದ ಎಲ್ಲಾ ಸ್ಕ್ಯಾನ್ ಮಾಡಿದ ಬಿಲ್‌ಗಳು ಮತ್ತು ಆದ್ಯತೆಗಳನ್ನು ಅಳಿಸುತ್ತದೆ.</string>
+    <string name="btn_delete">ಅಳಿಸಿ</string>
+</resources>

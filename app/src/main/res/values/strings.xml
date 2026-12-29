@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BillGuard</string>
+    <string name="disclaimer_banner">Results are informational and do not constitute legal or tax advice.</string>
+    <string name="status_no_issues">No issues found</string>
+    <string name="status_possible_mismatch">Possible rate mismatch</string>
+    <string name="status_needs_review">Needs review</string>
+    <string name="status_unverified_gstin">GSTIN could not be verified</string>
+    <string name="composition_scheme_warning">Seller is registered under Composition Scheme and cannot charge GST separately.</string>
+    
+    <!-- Onboarding -->
+    <string name="onboarding_title">Smart GST Verification for Indian Consumers</string>
+    <string name="onboarding_subtitle">Scan your paper bills, verify GSTINs, and ensure accurate GST rates.</string>
+    <string name="onboarding_consent_label">Contribute anonymized verification data to help the community check shop trust scores (DPDP Act compliant). You can change this anytime in Settings.</string>
+    <string name="onboarding_consent_accept">I Agree &amp; Continue</string>
+    <string name="onboarding_consent_decline">Continue without sharing</string>
+    
+    <!-- Home -->
+    <string name="home_title">BillGuard</string>
+    <string name="home_recent_bills">Recent Scans</string>
+    <string name="home_monthly_spend">Monthly GST &amp; Spend</string>
+    <string name="home_no_bills">No bills scanned yet. Tap the scan button below to get started.</string>
+    <string name="scan_fab_content_desc">Scan new bill</string>
+    
+    <!-- Scan -->
+    <string name="scan_title">Scan Bill</string>
+    <string name="scan_processing">Processing bill image...</string>
+    <string name="scan_extracting_ocr">Running on-device OCR...</string>
+    <string name="scan_llm_fallback">Refining extraction with AI...</string>
+    
+    <!-- Review -->
+    <string name="review_title">Review Extracted Data</string>
+    <string name="review_subtitle">Verify extracted fields before running GST verification.</string>
+    <string name="label_store_name">Store Name</string>
+    <string name="label_gstin">GSTIN</string>
+    <string name="label_invoice_number">Invoice Number</string>
+    <string name="label_invoice_date">Invoice Date (YYYY-MM-DD)</string>
+    <string name="label_total_tax">Total Tax (₹)</string>
+    <string name="label_grand_total">Grand Total (₹)</string>
+    <string name="label_line_items">Line Items</string>
+    <string name="btn_add_item">Add Item</string>
+    <string name="btn_verify_bill">Run GST Verification</string>
+    
+    <!-- Verification Result -->
+    <string name="verification_title">Verification Result</string>
+    <string name="section_gstin_details">GSTIN Details</string>
+    <string name="section_tax_analysis">Tax Analysis</string>
+    <string name="section_items">Item-by-Item Breakdown</string>
+    <string name="charged_vs_expected">Charged: %1$.1f%% | Expected: %2$.1f%%</string>
+    <string name="possible_overcharge">Possible extra charged: ₹%1$.2f</string>
+    <string name="total_possible_overcharge">Total possible overcharge: ₹%1$.2f</string>
+    <string name="btn_view_shop_trust">View Shop Trust Details</string>
+    <string name="btn_save_bill">Save Bill</string>
+    
+    <!-- Insights -->
+    <string name="insights_title">Insights &amp; Expenses</string>
+    <string name="insights_total_spend">Total Spent: ₹%1$.2f</string>
+    <string name="insights_total_gst">Total GST Paid: ₹%1$.2f</string>
+    <string name="filter_all">All Categories</string>
+    
+    <!-- Shop Detail -->
+    <string name="shop_detail_title">Shop Trust Information</string>
+    <string name="shop_not_enough_data">Not enough data yet</string>
+    <string name="shop_factual_summary">%1$d of %2$d bills checked for this shop showed a possible rate mismatch (last 12 months).</string>
+    <string name="shop_disclaimer">Based on user-scanned bills; may include misclassification.</string>
+    <string name="btn_report_dispute">Report an error / Shop owner dispute</string>
+    <string name="dispute_dialog_title">Submit Dispute</string>
+    <string name="dispute_reason_hint">Explain the issue with the trust statistics...</string>
+    <string name="btn_submit">Submit</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="dispute_under_review_note">Some counts for this shop are currently under review.</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_contribution">Contribute anonymized data</string>
+    <string name="settings_contribution_desc">Help other consumers verify shops by contributing anonymized verification findings.</string>
+    <string name="settings_export_csv">Export Data (CSV)</string>
+    <string name="settings_delete_all">Delete All My Data</string>
+    <string name="delete_confirm_title">Delete all stored data?</string>
+    <string name="delete_confirm_desc">This will erase all scanned bills, cached records, and preference overrides from your device.</string>
+    <string name="btn_delete">Delete</string>
+
+    <!-- Accessibility content descriptions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_camera">Open camera scanner</string>
+    <string name="cd_gallery">Choose from gallery</string>
+</resources>
